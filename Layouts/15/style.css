@@ -1,0 +1,229 @@
+html, body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+/* body{ */
+    /* border: 5px solid red; */
+/* } */
+
+.outer-main-div {
+    display: flex;
+    /* flex-direction: column; */
+    height: 100%;
+    border: 2px solid grey;
+    /* flex-direction: ; */
+}
+
+.left{
+    flex: 1;
+    border: 2px solid grey;
+    display: flex;
+    flex-direction: column;
+}
+
+.left-up{
+    height: 60px;
+    margin: 20px;
+    /* border: 2px solid grey; */
+    background-color: rgb(244, 241, 241);
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.inside-left-up{
+    height: 30%;
+    width: 85%;
+    /* display: flex; */
+    border: 2px solid rgb(230, 229, 229);
+    background-color: rgb(230, 229, 229);
+
+}
+
+.left-down{
+    height: 1200px;
+    /* border: 2px solid blue; */
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.inside-left-down{
+    height: 40px;
+    width: 99%;
+    /* display: flex; */
+    /* border: 2px solid skyblue; */
+    /* background-color: rgb(243, 247, 250); */
+    display: flex;
+    align-items: center;
+    margin: 2px;
+    border-radius: 4px;
+    
+}
+
+.inside-left-down:hover{
+    background-color: rgb(243, 241, 240);
+    
+}
+
+.left-down-content{
+    height: 40%;
+    width: 50%;
+    /* border: 2px solid pink; */
+    margin-left: 10px;
+    border-radius: 5px;
+    background-color: rgb(235, 235, 235);
+}
+
+.selected{
+    background-color: rgb(220, 218, 218);
+}
+
+.selected > .left-down-content{
+    background-color: rgb(185, 183, 183);
+}
+
+.right {
+  flex: 6;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+.right-up {
+  height: 80px;
+  border-bottom: 1px solid #dcdcdc;
+  display: flex;
+  align-items: center;
+}
+
+.inside-right-up {
+  width: 140px;
+  height: 32px;
+  background: #cfcfcf;
+  border-radius: 6px;
+  margin-left: 24px;
+}
+
+/* Main content wrapper */
+.right-down {
+  width: 70%;
+  margin-left: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Sections */
+.inside-right-down {
+  padding: 32px 0;
+}
+
+/* Section rows */
+.right-down-1,
+.right-down-2 {
+  display: flex;
+  justify-content: space-between;
+  border-bottom: 1px solid #e2e2e2;
+}
+
+/* Left text blocks */
+.right-down-1-1 {
+  width: 55%;
+}
+
+.right-down-1-1-1 {
+  width: 25%;
+  height: 18px;
+  background: #b9b8b8;
+  border-radius: 5px;
+  margin-bottom: 12px;
+}
+
+.right-down-1-1-2,
+.right-down-1-1-3 {
+  margin-bottom: 12px;
+}
+
+.right-down-1-1-2-1,
+.right-down-1-1-3 .right-down-1-1-2-1 {
+  width: 20%;
+  height: 17px;
+  background: #dcdcdc;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.right-down-1-1-2-2,
+.right-down-1-1-3 .right-down-1-1-2-2 {
+  width: 55%;
+  height: 12px;
+  background: #ededed;
+  border-radius: 6px;
+}
+
+/* Right action buttons */
+.right-down-1-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.right-down-1-2-1,
+.right-down-1-2-2 {
+  width: 250px;
+  height: 34px;
+  background: #f0f0f0;
+  border-radius: 5px;
+  margin-bottom: 14px;
+}
+
+/* Toggle buttons section */
+.right-down-2-2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.right-down-2-2-1,
+.right-down-2-2-2 {
+  width: 56px;
+  height: 28px;
+  border-radius: 14px;
+  margin-bottom: 14px;
+}
+
+.right-down-2-2-1 {
+  background: #cfcfcf;
+}
+
+.right-down-2-2-2 {
+  background: #000;
+}
+
+/* Bottom buttons */
+.right-down-3 {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  padding-top: 32px;
+}
+
+.right-down-3-1,
+.right-down-3-2 {
+  width: 110px;
+  height: 40px;
+  border-radius: 10px;
+}
+
+.right-down-3-1 {
+  background: #e5e5e5;
+}
+
+.right-down-3-2 {
+  background: #000;
+}

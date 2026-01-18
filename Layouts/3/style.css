@@ -1,0 +1,170 @@
+html,
+body {
+    width: 99.7%;
+    height: 99.7%;
+    margin: 0;
+    padding: 0;
+}
+
+.app {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid lightgrey;
+}
+
+.topbar {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid lightgrey;
+}
+
+.brand,
+.search-bar,
+.user-chip {
+    height: 50%;
+    margin-top: 18px;
+    background-color: lightgrey;
+    border-radius: 8px;
+}
+
+.brand {
+    width: 200px;
+    margin-left: 20px;
+    background-color: black;
+}
+
+.search-bar {
+    width: 400px;
+    border-radius: 20px;
+}
+
+.user-chip {
+    width: 50px;
+    margin-right: 20px;
+    border-radius: 25px;
+}
+
+.workspace {
+    flex: 1;
+    display: flex;
+    border: 1px solid lightgrey;
+}
+
+.filters {
+    flex: 1;
+    border: 1px solid lightgrey;
+    margin: 2px;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter-group {
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    height: 100px;
+}
+
+.filter-group.compact {
+    height: 50px;
+}
+
+.filter-label {
+    width: 60px;
+    height: 20px;
+    background-color: rgb(196, 194, 194);
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.filter-input {
+    height: 25px;
+    background-color: rgb(242, 241, 241);
+    border-radius: 5px;
+}
+
+.filter-option {
+    height: 20px;
+    background-color: rgb(242, 241, 241);
+    border-radius: 5px;
+    margin-bottom: 6px;
+}
+
+.results {
+    flex: 7;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.results-header {
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.results-title {
+    width: 250px;
+    height: 40%;
+    background-color: lightgrey;
+    border-radius: 5px;
+}
+
+.results-sort {
+    width: 150px;
+    height: 40%;
+    background-color: lightgrey;
+    border-radius: 5px;
+}
+
+.card-grid {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.result-card {
+    background-color: rgb(249, 247, 247);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-media {
+    flex: 1;
+    background-color: rgb(210, 208, 208);
+    border-bottom: 1px solid rgb(210, 208, 208);
+}
+
+.card-body {
+    margin: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    width: 80%;
+    height: 25px;
+    background-color: lightgrey;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.card-meta {
+    width: 60%;
+    height: 20px;
+    background-color: lightgrey;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.card-action {
+    width: 40%;
+    height: 35px;
+    background-color: rgb(180, 179, 179);
+    border-radius: 5px;
+}
